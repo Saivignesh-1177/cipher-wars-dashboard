@@ -1,32 +1,69 @@
 # CIPHER WARS — Live Binary Battle Dashboard
 
-An interactive, single-file teaching dashboard covering **2,500 years of attacks**, from the Spartan scytale
-to MOVEit. It's built for live security briefings and classroom sessions.
-
 **Live demo:** https://saivignesh-1177.github.io/cipher-wars-dashboard/
 
-## What it shows
+An interactive, single-file teaching dashboard that replays **20 landmark attacks** — from the
+Spartan scytale (~700 BC) to the MOVEit mass exploit (2023) — and traces each one **all the way down
+the stack**: from the human who was tricked, through the application, OS, wire, CPU and memory, to
+the logic gates and finally the **single switch (0/1)** the machine was fooled into trusting.
 
-| Panel | Purpose |
+> Educational only. Every scenario describes the *concept*, the real-world attack vector and the
+> defence that stopped it. There is no exploit code, payload or tooling in this repository.
+
+## Why I built it
+
+Most security training stops at "the attacker sent a phishing email" or "they exploited a CVE".
+I wanted a tool that forces the question **"and then what physically happened?"** — because
+defenders who understand the mechanism pick better controls than defenders who memorise headlines.
+
+## Features
+
+| Area | What it shows |
 |---|---|
-| **Attack Arsenal** | Historic and modern incidents (Enigma, Morris Worm, Stuxnet, Heartbleed, WannaCry, NotPetya, SolarWinds, Log4Shell, Colonial Pipeline, MOVEit …) |
-| **Binary Battlefield** | Animated attacker-vs-defender view of the selected campaign |
-| **Threat Dossier** | Year, actor class, vector, impact and the defensive lesson |
-| **System Integrity / Live Telemetry / Event Stream** | A simulated SOC view of how the incident would look to defenders |
-| **Anatomy of the Attack: Descent to the Atom Switch** | Follows one incident down the stack: application → OS → CPU → transistor → electrons |
-| **History of Conflict** | Timeline from classical ciphers to modern cyber warfare |
+| **Attack arsenal** | 20 scenarios filterable by era: Ancient · Analog · Digital |
+| **Kill-chain bar** | 7-stage progression (Recon → Actions on Objectives) lighting up live |
+| **Descent panel** | The attack plays out across 8 layers, L0 Human → L7 Switch, with the real step at each layer |
+| **Atom switch** | Live 8-bit register showing *which bits* the attack flips and why it matters |
+| **Threat dossier** | Year, actor, vector, impact, and the defence/lesson |
+| **Telemetry** | Packets fired, intrusions blocked, nodes breached, integrity gauge, threat level |
+| **Event stream** | Colour-coded ATK / DEF / SYS log |
+| **Timeline** | Click any point in history to load that era's attack |
 
-Everything is **conceptual and simulated**. It contains no exploit code and makes no network calls. It is meant
-for showing *why* defenses exist at each layer of the stack.
+### The 8-layer descent model
+
+```
+L0  Human        people & trust
+L1  Application  software / message
+L2  System       OS / apparatus
+L3  Channel      network / wire
+L4  Logic        CPU & instructions
+L5  Memory       state & buffers
+L6  Gates        binary decisions
+L7  Switch       the atom (0/1)   <- where every attack bottoms out
+```
+
+## Scenarios
+
+Scytale Intercept · Caesar Cipher Break · Enigma / ULTRA · Blue-Box Phreaking · Morris Worm ·
+ILOVEYOU · Code Red · SQL Slammer · Operation Aurora · Stuxnet · Heartbleed · Sony Pictures Hack ·
+Mirai Botnet · WannaCry · NotPetya · Equifax Breach · SolarWinds SUNBURST · Log4Shell ·
+Colonial Pipeline · MOVEit Mass Exploit
 
 ## Run it
 
-Open `index.html` in any modern browser. It needs no build step and has no dependencies.
+No build step, no dependencies, no network calls.
 
-## Presenting tips
+```bash
+git clone https://github.com/Saivignesh-1177/cipher-wars-dashboard
+cd cipher-wars-dashboard
+# open index.html in any modern browser
+```
 
-- Use full screen (F11) and pick an incident in the Arsenal. The other panels follow your selection.
-- To tell the "defense in depth" story, walk the Descent panel from the top down.
+## Skills demonstrated
+
+Threat modeling across abstraction layers · Cyber Kill Chain · historical incident analysis
+(Stuxnet, SolarWinds, Log4Shell, NotPetya …) · defensive-control mapping · security
+communication & training design · vanilla JS/CSS data visualisation.
 
 ## License
 
