@@ -1,11 +1,10 @@
-# CIPHER WARS — Live Binary Battle Dashboard
+<p align="center">
+  <img src="docs/header.png" width="100%" alt="cipher-wars-dashboard: 20 landmark attacks, scytale to MOVEit, traced down the stack to the bit they flipped. 20 attacks; 8 stack layers; 1 HTML file, offline">
+</p>
 
-**Live demo:** https://saivignesh-1177.github.io/cipher-wars-dashboard/
+**A single-file teaching dashboard that replays 20 landmark attacks, from the Spartan scytale (about 700 BC) to the MOVEit mass exploit (2023), and traces each one from the person who was tricked down through the application, OS, wire, CPU and memory to the bit the machine was fooled into trusting.** One HTML file, no dependencies, no network requests.
 
-An interactive, single-file teaching dashboard that replays **20 landmark attacks** — from the
-Spartan scytale (~700 BC) to the MOVEit mass exploit (2023) — and traces each one **all the way down
-the stack**: from the human who was tricked, through the application, OS, wire, CPU and memory, to
-the logic gates and finally the **single switch (0/1)** the machine was fooled into trusting.
+**Open it:** https://saivignesh-1177.github.io/cipher-wars-dashboard/
 
 > Educational only. Every scenario describes the *concept*, the real-world attack vector and the
 > defence that stopped it. There is no exploit code, payload or tooling in this repository.
@@ -13,7 +12,7 @@ the logic gates and finally the **single switch (0/1)** the machine was fooled i
 ## Why I built it
 
 Most security training stops at "the attacker sent a phishing email" or "they exploited a CVE".
-I wanted a tool that forces the question **"and then what physically happened?"** — because
+I wanted a tool that forces the question **"and then what physically happened?"**, because
 defenders who understand the mechanism pick better controls than defenders who memorise headlines.
 
 ## Features
@@ -62,9 +61,9 @@ cd cipher-wars-dashboard
 ## Skills demonstrated
 
 Threat modeling across abstraction layers · Cyber Kill Chain · historical incident analysis
-(Stuxnet, SolarWinds, Log4Shell, NotPetya …) · defensive-control mapping · security
+(Stuxnet, SolarWinds, Log4Shell, NotPetya) · defensive-control mapping · security
 communication & training design · vanilla JS/CSS data visualisation.
 
 ## License
 
-MIT
+MIT. The embedded fonts (Barlow Condensed, IBM Plex Mono) are under the SIL Open Font License.
